@@ -640,7 +640,7 @@ class WikipediaSearchTool(Tool):
             return f"✅ **Wikipedia Page:** {title}\n\n**Content:** {text}\n\n🔗 **Read more:** {url}"
 
         except Exception as e:
-            return f"Error fetching Wikipedia summary: {str(e)}"
+            return f"Error fetching Wikipedia page: {str(e)}"
 
 
 class SpeechToTextTool(PipelineTool):
